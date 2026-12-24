@@ -127,9 +127,9 @@
       </div>
       <img
         src="./assets/arrow.png"
-        alt="Arrow icon"
+        alt="Scroll to Experience"
         class="icon arrow"
-        onclick="location.href='./#experience'"
+        onclick="document.getElementById('experience').scrollIntoView({ behavior: 'smooth' })"
       />
     </section>
 
@@ -138,7 +138,7 @@
       <p class="section__text__p1">Explore My</p>
       <h1 class="title">Experience</h1>
       <div class="experience-details-container">
-        <div class="about-containers">
+        <div class="experience-grid">
           <div class="details-container">
             <h2 class="experience-sub-title">Web Development</h2>
             <div class="article-container">
@@ -273,13 +273,60 @@
               </article>
             </div>
           </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Blockchain</h2>
+            <div class="article-container">
+              <article>
+                <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
+                <div>
+                  <h3>Solidity</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
+                <div>
+                  <h3>Smart Contracts</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
+                <div>
+                  <h3>MetaMask &amp; Web3</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
+                <div>
+                  <h3>Ganache</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
+                <div>
+                  <h3>Leaflet.js</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img src="./assets/checkmark.png" alt="Skill icon" class="icon" />
+                <div>
+                  <h3>MCDM (AHP/TOPSIS/VIKOR)</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+            </div>
+          </div>
         </div>
       </div>
       <img
         src="./assets/arrow.png"
-        alt="Arrow icon"
+        alt="Scroll to Projects"
         class="icon arrow"
-        onclick="location.href='./#projects'"
+        onclick="document.getElementById('projects').scrollIntoView({ behavior: 'smooth' })"
       />
     </section>
 
@@ -667,30 +714,92 @@
             </div>
           </div>
 
+          <!-- Project 7: Landslide Risk Recommender (Blockchain + MCDM) -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-7-blockchain-landslide-11-visualisasi-chain-map.jpg"
+                alt="Landslide Recommender System (Blockchain & MCDM)"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Landslide Risk Recommender (Blockchain &amp; MCDM)</h2>
+            <div class="project-description-scrollable">
+              <p>Aplikasi terdesentralisasi (<strong>DApp</strong>) berbasis <strong>Blockchain</strong>, <strong>AI</strong>, dan metode <strong>Multi Criteria Decision Making (MCDM)</strong> untuk memetakan, menganalisis, serta merekomendasikan tingkat risiko tanah longsor di Pulau Jawa secara transparan, aman, dan <em>immutable</em>. Sistem mengintegrasikan autentikasi dompet <strong>MetaMask</strong>, <strong>Smart Contract</strong> pada jaringan lokal <strong>Ganache</strong>, komputasi <strong>AHP, TOPSIS, dan VIKOR</strong>, serta visualisasi peta geospasial interaktif menggunakan <strong>Leaflet.js</strong>.</p>
+
+              <h4>KPIs &amp; Metrics:</h4>
+              <ul>
+                <li><strong>12</strong> Tahapan Penelitian End-to-End</li>
+                <li><strong>10</strong> Parameter Risiko Tanah Longsor</li>
+                <li><strong>3</strong> Metode MCDM (AHP, TOPSIS, VIKOR)</li>
+                <li><strong>5</strong> Level Klasifikasi Risiko (Very Low – Very High)</li>
+              </ul>
+
+              <h4>Key Highlights:</h4>
+              <ul>
+                <li><strong>Autentikasi Web3 (MetaMask):</strong> Pengguna mengakses DApp dengan menghubungkan dompet MetaMask melalui ekstensi browser untuk keamanan transaksi terdesentralisasi.</li>
+                <li><strong>Pencatatan Blockchain &amp; Chain Linkage:</strong> Setiap input parameter dan hasil rekomendasi dicatat ke Smart Contract beserta <em>Gas Used</em>, <em>Timestamp</em>, <em>Prev Block Hash</em>, dan <em>Curr Block Hash</em> sehingga tidak dapat dimanipulasi.</li>
+                <li><strong>Komputasi MCDM Terverifikasi:</strong> Perhitungan AHP (bobot &amp; Consistency Ratio), TOPSIS (jarak solusi ideal), dan VIKOR (indeks kompromi Q, S, R) ditampilkan transparan di UI serta console log dan tersimpan permanen di Ganache.</li>
+                <li><strong>Visualisasi Chain Map Interaktif:</strong> Peta Leaflet menampilkan marker lokasi dan perbandingan skor risiko ketiga metode MCDM beserta bukti hash transaksi blockchain tiap wilayah.</li>
+                <li>Klik tombol <strong>Detail</strong> untuk melihat 15 dokumentasi gambar beserta penjelasan lengkap tiap tahapan penelitian.</li>
+              </ul>
+            </div>
+            <div class="project-tools">
+              <span class="tool-tag">Blockchain</span>
+              <span class="tool-tag">Smart Contract</span>
+              <span class="tool-tag">MetaMask</span>
+              <span class="tool-tag">Ganache</span>
+              <span class="tool-tag">React.js</span>
+              <span class="tool-tag">Leaflet.js</span>
+              <span class="tool-tag">AHP</span>
+              <span class="tool-tag">TOPSIS</span>
+              <span class="tool-tag">VIKOR</span>
+              <span class="tool-tag">MCDM</span>
+            </div>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="location.href='https://github.com/RizalIndriawan/BlockchainV2.git'"
+              >
+                Github
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                onclick="openGallery('Landslide Risk Recommender (Blockchain & MCDM)', 'blockchain-landslide')"
+              >
+                Detail
+              </button>
+            </div>
+          </div>
+
         </div>
       </div>
       <img
         src="./assets/arrow.png"
-        alt="Arrow icon"
+        alt="Scroll to Contact"
         class="icon arrow"
-        onclick="location.href='./#contact'"
+        onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })"
       />
     </section>
 
     <!-- GALLERY MODAL -->
     <div id="gallery-modal" class="gallery-modal">
-      <div class="gallery-modal-content">
+      <div class="gallery-modal-content" onclick="event.stopPropagation()">
         <div class="gallery-header">
           <h2 id="gallery-title"></h2>
           <span class="gallery-close" onclick="closeGallery()">&times;</span>
         </div>
         <div class="gallery-main">
-          <button class="gallery-nav gallery-prev" onclick="prevImage()">&#10094;</button>
+          <button class="gallery-nav gallery-prev" type="button" aria-label="Previous image" onclick="prevImage()">&#10094;</button>
           <img id="gallery-main-img" src="" alt="Project screenshot" />
-          <button class="gallery-nav gallery-next" onclick="nextImage()">&#10095;</button>
+          <button class="gallery-nav gallery-next" type="button" aria-label="Next image" onclick="nextImage()">&#10095;</button>
         </div>
         <p class="gallery-counter"><span id="gallery-current">1</span> / <span id="gallery-total">1</span></p>
         <div id="gallery-thumbnails" class="gallery-thumbnails"></div>
+        <div id="gallery-caption" class="gallery-caption">
+          <h3 id="gallery-caption-title"></h3>
+          <div id="gallery-caption-body" class="gallery-caption-body"></div>
+        </div>
       </div>
     </div>
 
